@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Pharmacy Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="update-container">
+        <h2>Update Pharmacy Profile</h2>
+        <form id="updatePharmacyForm">
+            <div class="section">
+                <h3>Account Information</h3>
+                <input type="text" id="u_username" placeholder="Username" required>
+                <input type="password" id="u_password" placeholder="New Password" required>
+                <input type="email" id="u_email" placeholder="Email Address" required>
+                <input type="text" id="u_phone" placeholder="Phone Number" required>
+            </div>
+
+            <div class="section">
+                <h3>Location Details</h3>
+                <input type="text" id="u_bno" placeholder="Building No" required>
+                <input type="text" id="u_street" placeholder="Street Name" required>
+                <input type="text" id="u_city" placeholder="City" required>
+            </div>
+
+            <div class="section">
+                <h3>Pharmacy Specific Details</h3>
+                <input type="text" id="u_pname" placeholder="Pharmacy Name" required>
+                <input type="text" id="u_regno" placeholder="Pharmacist Registration No" required>
+            </div>
+
+            <button type="submit" class="update-btn">Save All Changes</button>
+            <button type="button" onclick="window.location.href='client_dashboard.html'">Cancel</button>
+        </form>
+    </div>
+
+    <script src="update_pharmacy.js"></script>
+</body>
+</html>

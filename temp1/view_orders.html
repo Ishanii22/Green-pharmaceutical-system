@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Previous Orders</title>
+</head>
+<body>
+
+    <h2>My Previous Orders</h2>
+
+    <table border="1" style="width: 100%; border-collapse: collapse; text-align: left;">
+        <thead>
+            <tr style="background-color: #f2f2f2;">
+                <th style="padding: 10px;">Order ID</th>
+                <th style="padding: 10px;">Total Amount</th>
+                <th style="padding: 10px;">Status</th>
+                <th style="padding: 10px;">Order Date</th>
+            </tr>
+        </thead>
+        <tbody id="ordersBody">
+            <tr>
+                <td colspan="4" style="text-align: center; padding: 20px;">Loading orders...</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br>
+    <a href="client_dashboard.html">Back to Dashboard</a>
+
+    <script src="view_orders.js"></script>
+
+</body>
+</html>

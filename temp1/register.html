@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="register-container">
+    <h2>Client Registration</h2>
+    <form id="registerForm">
+        <input type="text" id="r_username" placeholder="Username" required>
+        <input type="password" id="r_password" placeholder="Password" required>
+        <input type="email" id="r_email" placeholder="Email" required>
+        <input type="text" id="r_phone" placeholder="Phone No" required>
+        <input type="text" id="r_bno" placeholder="Building No" required>
+        <input type="text" id="r_street" placeholder="Street" required>
+        <input type="text" id="r_city" placeholder="City" required>
+
+        <label>Select Client Type:</label>
+        <select id="r_type" onchange="toggleFields()" required>
+            <option value="">-- Select --</option>
+            <option value="Hospital">Hospital</option>
+            <option value="Pharmacy">Pharmacy</option>
+        </select>
+
+        <div id="hospitalFields" style="display:none; border: 1px solid #ccc; padding: 10px; margin-top: 10px;">
+            <h4>Hospital Details</h4>
+            <input type="text" id="r_hname" placeholder="Hospital Name">
+            <input type="text" id="r_branch" placeholder="Branch">
+            <input type="text" id="r_director" placeholder="Director Name">
+            <input type="number" id="r_wards" placeholder="Ward Count">
+        </div>
+
+        <div id="pharmacyFields" style="display:none; border: 1px solid #ccc; padding: 10px; margin-top: 10px;">
+            <h4>Pharmacy Details</h4>
+            <input type="text" id="r_pname" placeholder="Pharmacy Name">
+            <input type="text" id="r_regno" placeholder="Pharmacist Reg No">
+        </div>
+
+        <button type="submit" style="margin-top: 20px;">Register Now</button>
+    </form>
+</div>
+<script src="register.js"></script>
+</body>
+</html>

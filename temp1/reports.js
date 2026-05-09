@@ -1,0 +1,55 @@
+/* ---------- REPORTS MANAGEMENT JS ---------- */
+
+document.addEventListener('DOMContentLoaded', () => {
+    loadAllReports();
+});
+
+async function loadAllReports() {
+    console.log("Fetching all reports...");
+    
+    await fetchReport('get_monthly_sales', 'monthlySalesTable', ['month', 'total']);
+    await fetchReport('get_most_selling', 'mostSellingTable', ['brand_name', 'total_qty']);
+    await fetchReport('get_top_clients', 'topClientsTable', ['username', 'total_spent']);
+    await fetchReport('get_expiry_report', 'expiryTable', ['brand_name', 'expiry_date']);
+    await fetchReport('get_low_stock', 'lowStockTable', ['brand_name', 'current_quantity']);
+}
+
+
+async function fetchReport(action, tableId, columns) {
+    try {
+        const response = await fetch(`index.php?action=${action}`);
+        const result = await response.json();
+
+        if (result.success) {
+            const table = document.getElementById(tableId);
+            const header = table.rows[0].innerHTML;
+            table.innerHTML = `<tr>${header}</tr>`;
+
+            if (result.data.length === 0) {
+                table.innerHTML += `<tr><td colspan="${columns.length}" style="text-align:center;">No data available</td></tr>`;
+                return;
+            }
+
+            result.data.forEach(item => {
+                let row = "<tr>";
+                columns.forEach(col => {
+                    let value = item[col];
+                    if (col === 'total' || col === 'total_spent') {
+                        value = "Rs. " + parseFloat(value).toLocaleString();
+                    }
+                    row += `<td>${value}</td>`;
+                });
+                row += "</tr>";
+                table.innerHTML += row;
+            });
+        } else {
+            console.error(`Error loading ${action}:`, result.message);
+        }
+    } catch (error) {
+        console.error(`Network error loading ${action}:`, error);
+    }
+}
+
+function refreshReports() {
+    loadAllReports();
+}

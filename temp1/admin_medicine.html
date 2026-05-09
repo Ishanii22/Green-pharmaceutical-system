@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="window.location.href='admin_dashboard.html'" style="margin-bottom: 10px;">Back to Dashboard</button>
+    
+    <h3>Add New Medicine</h3>
+
+    <form id="medicineForm" onsubmit="addMedicine(event)">
+    <input type="text" id="m_generic" placeholder="Generic Name" required>
+    <input type="text" id="m_brand" placeholder="Brand Name" required>
+    <input type="text" id="m_dosage" placeholder="Dosage" required>
+    <input type="number" id="m_price" placeholder="Unit Price" step="0.01" required>
+    <input type="date" id="m_expiry" required>
+    <input type="number" id="m_qty" placeholder="Quantity" required>
+    <button type="submit">Add Medicine</button>
+</form>
+
+
+<hr>
+
+
+<h3>Available medicines in Medicine stock</h3>
+
+<table border="1" width="100%">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Brand (Generic)</th>
+            <th>Dosage</th>
+            <th>Price</th>
+            <th>Stock</th>
+            <th>Expiry</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="medicineTableBody"></tbody>
+</table>
+
+<script src="admin_medicine.js"></script>
+</body>
+</html>

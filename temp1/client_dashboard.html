@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2 id="welcomeText">Welcome</h2>
+    
+    <div id="profile-container">
+        <h3>Client Profile</h3>
+        <hr>
+        
+        <div class="profile-details">
+            <p><strong>Organization Name:</strong> <span id="prof-org-name"></span></p>
+            
+            <p><strong>Username:</strong> <span id="prof-username"></span></p>
+            <p><strong>Email:</strong> <span id="prof-email"></span></p>
+            <p><strong>Phone No:</strong> <span id="prof-phone"></span></p>
+            <p><strong>Address:</strong> <span id="prof-address"></span></p>
+            <p><strong>Client Type:</strong> <span id="prof-type"></span></p>
+        </div>
+
+        <button type="button" onclick="logout()" style="background-color: #f44336; color: white; border: none; padding: 10px 20px; cursor: pointer;">Log Out</button>
+    </div>
+
+    <h1>Green Pharmaceuticals</h1>
+    <h3>Leading the wayin Medical imports and distribution.</h3>
+
+    <h2>Welcome to the online ordering platform of Green Pharmaceuticals</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <img src="https://www.pharmtech.com/view/public-trust-in-medicine-quality-as-public-health-challenges-emerge" alt="Place Order">
+            <p>Select medicines, specify quantities, and place your order quickly.</p>
+            <button onclick="window.location.href='place_order.html'">PLACE ORDER</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150" alt="View Orders">
+            <p>Check all your past orders and see their status in one place.</p>
+            <button onclick="window.location.href='view_orders.html'">VIEW PREVIOUS ORDERS</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150" alt="Update Profile">
+            <h3>Account Settings</h3>
+            <p>Manage your account details and keep your information up to date.</p>
+            <button onclick="goToEditProfile()">UPDATE YOUR ACCOUNT</button>
+        </div>
+    </div>
+
+    <script src="client_dashboard.js"></script>
+</body>
+</html>

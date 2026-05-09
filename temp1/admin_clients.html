@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="window.location.href='admin_dashboard.html'" style="margin-bottom: 10px;">Back to Dashboard</button>
+    
+    <h2>Registered Clients</h2>
+<table border="1" width="100%" style="border-collapse: collapse; text-align: left;">
+    <thead>
+        <tr style="background-color: #f2f2f2;">
+            <th>ID</th>
+            <th>User</th>
+            <th>Organization Details</th>
+            <th>Type</th>
+            <th>Address</th>
+            <th>Contact</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="clientTableBody"></tbody>
+</table>
+
+<script src="admin_clients.js"></script>
+</body>
+</html>

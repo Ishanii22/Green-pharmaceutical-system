@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Reports - Management System</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 30px; background: #f0f2f5; color: #333; }
+        .header-section { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+        h2 { margin: 0; color: #1a73e8; }
+        
+        button { 
+            background-color: #1a73e8; color: white; border: none; padding: 10px 20px; 
+            border-radius: 5px; cursor: pointer; font-weight: bold; transition: background 0.3s;
+        }
+        button:hover { background-color: #1557b0; }
+
+        .report-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(450px, 1fr)); gap: 25px; }
+        .card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        h3 { color: #2c3e50; border-bottom: 2px solid #f0f2f5; padding-bottom: 12px; margin-top: 0; }
+        
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { text-align: left; padding: 12px; border-bottom: 1px solid #edf2f7; }
+        th { background: #f8f9fa; font-weight: 600; color: #4a5568; }
+        tr:hover { background-color: #fcfcfc; }
+        
+        .low-stock { color: #e53e3e; font-weight: bold; }
+        .currency { color: #2f855a; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="header-section">
+        <h2>Business Analytics Dashboard</h2>
+        <button onclick="loadAllReports()">Refresh All Reports</button>
+    </div>
+
+    <div class="report-grid">
+        <div class="card">
+            <h3>Monthly Sales Revenue</h3>
+            <table id="monthlySalesTable">
+                <thead><tr><th>Month</th><th>Revenue (Rs.)</th></tr></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <div class="card">
+            <h3>Top 5 Selling Medicines</h3>
+            <table id="mostSellingTable">
+                <thead><tr><th>Medicine Brand</th><th>Units Sold</th></tr></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <div class="card">
+            <h3>Top Purchasing Clients</h3>
+            <table id="topClientsTable">
+                <thead><tr><th>Client Name</th><th>Total Spent</th></tr></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <div class="card">
+            <h3>Expiry Alerts (Next 6 Months)</h3>
+            <table id="expiryTable">
+                <thead><tr><th>Medicine</th><th>Expiry Date</th></tr></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <div class="card">
+            <h3>Low Stock Alert (Below 50 Units)</h3>
+            <table id="lowStockTable">
+                <thead><tr><th>Medicine Name</th><th>Current Qty</th></tr></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="reports.js"></script>
+</body>
+</html>

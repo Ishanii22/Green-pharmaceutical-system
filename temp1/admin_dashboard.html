@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Green Pharma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="admin-header">
+        <h1>Admin Control Panel</h1>
+        <p>Welcome back, Administrator!</p>
+    </div>
+
+    <div class="card-container">
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150?text=Medicines" alt="Medicines">
+            <h3>Manage Medicines</h3>
+            <p>Add new stocks, update prices, and remove expired medicines from the inventory.</p>
+            <button onclick="window.location.href='admin_medicine.html'">GO TO INVENTORY</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150?text=Orders" alt="Orders">
+            <h3>Client Orders</h3>
+            <p>View incoming orders from hospitals and pharmacies, and update their delivery status.</p>
+            <button onclick="window.location.href='admin_orders.html'">VIEW ORDERS</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150?text=Clients" alt="Clients">
+            <h3>Registered Clients</h3>
+            <p>Monitor registered hospitals and pharmacies, and manage their account access.</p>
+            <button onclick="window.location.href='admin_clients.html'">MANAGE CLIENTS</button>
+        </div>
+
+        <div class="card analytics-card">
+            <img src="https://via.placeholder.com/250x150?text=Analytics" alt="Analytics">
+            <h3>Business Analytics</h3>
+            <p>View sales trends, most selling products, expiry alerts, and low stock reports.</p>
+            <button onclick="window.location.href='admin_reports.html'">VIEW REPORTS</button>
+        </div>
+</div>
+
+    </div>
+
+    <div style="text-align: center; margin-top: 30px;">
+        <button class="logout-btn" onclick="adminLogout()">Logout</button>
+    </div>
+
+    <script>
+        function adminLogout() {
+            
+            alert("Logging out from Admin Panel...");
+            window.location.href = 'login.html';
+        }
+    </script>
+
+</body>
+</html>

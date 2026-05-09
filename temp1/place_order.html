@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Available medicines</h2>
+    <div id="medicineList" style="height: 300px; overflow-y: auto; margin-top: 20px; border: 1px solid #ddd;"></div>
+
+    
+    
+    <div id="bill-card" style="margin-top: 30px; padding: 20px; border: 1px solid #ccc;">
+    <h3>Your Order Bill</h3>
+    <table id="bill-table" border="1" style="width: 100%; border-collapse: collapse;">
+        <thead>
+            <tr>
+                <th>Medicine ID</th>
+                <th>Unit Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody id="bill-body">
+            </tbody>
+    </table>
+    <h4 id="grand-total">Total: Rs. 0.00</h4>
+    <button type="button" onclick="submitOrder()" style="background-color: #e67e22; color: white; padding: 10px 20px; border: none; cursor: pointer; margin-top: 10px;">Submit Order</button>
+    <button type="button" onclick="clearBill()" style="background-color: #f44336; color: white;">Clear Bill</button>
+    </div>
+
+    <script src="place_order.js"></script>
+</body>
+</html>
